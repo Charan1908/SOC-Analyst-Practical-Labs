@@ -37,16 +37,16 @@ Explored the Wazuh dashboard and reviewed its security monitoring features.
 
 ### Screenshot – Wazuh Dashboard
 
-![Wazuh Dashboard](Screenshots/01-wazuh-dashboard.png)
+![Wazuh Dashboard](Screenshots/Wazuh%20Dashboard%20Overview.png)
 
 ## 4. Agent Monitoring
 
 Agent monitoring helps security analysts check endpoint connectivity and monitor the security status of connected systems.
 
+
 ## 5. Security Alert Analysis
 
 Security alert analysis helps identify and investigate events based on severity, rule IDs, timestamps, and affected endpoints.
-
 
 ## 6. File Integrity Monitoring (FIM)
 
@@ -54,7 +54,7 @@ File Integrity Monitoring monitors file changes, including modifications to file
 
 ### Screenshot – File Integrity Monitoring
 
-![Wazuh File Integrity Monitoring](Screenshots/02-file-integrity-monitoring.png)
+![Wazuh FIM](Screenshots/FIM.png)
 
 ## 7. Vulnerability Detection
 
@@ -67,7 +67,7 @@ Explored the MITRE ATT&CK module to understand how security alerts can be mapped
 
 ### Screenshot – MITRE ATT&CK
 
-![Wazuh MITRE ATT&CK](Screenshots/03-mitre-attck.png)
+![Wazuh MITRE ATT&CK](Screenshots/Mitre%20ATT%26CK.png)
 
 ## 9. Configuration Assessment
 
@@ -75,7 +75,7 @@ Configuration Assessment helps evaluate system security configurations against s
 
 ### Screenshot – Configuration Assessment
 
-![Wazuh Configuration Assessment](Screenshots/04-configuration-assessment.png)
+![Wazuh Configuration Assessment](Screenshots/Configuration%20Assessment.png)
 
 ## 10. Key Learning
 
@@ -101,7 +101,3 @@ All practical screenshots are stored in:
 
 `03-Wazuh-SIEM/Screenshots/`
 
-- `01-wazuh-dashboard.png`
-- `02-file-integrity-monitoring.png`
-- `03-mitre-attck.png`
-- `04-configuration-assessment.png`

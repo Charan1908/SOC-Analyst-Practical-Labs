@@ -75,18 +75,23 @@ cat output/analysis.json
 ## Evidence Screenshots
 
 ### 1. Suspicious Email Sample
+<img width="498" height="319" alt="Screenshot_3" src="https://github.com/user-attachments/assets/678df8a1-fa90-46b9-916c-cc65062edce1" />
+
 
 
 
 ### 2. Python Analyser Code
+<img width="1718" height="878" alt="Screenshot_4" src="https://github.com/user-attachments/assets/2f160427-7f11-4590-bead-3f90856b8fc9" />
 
 
 
 ### 3. Detection Results
+<img width="517" height="312" alt="Screenshot_1" src="https://github.com/user-attachments/assets/33202ec7-7151-4fba-86c6-c3dc20aab1e6" />
 
 
 
 ### 4. JSON Analysis Report
+<img width="460" height="310" alt="Screenshot_2" src="https://github.com/user-attachments/assets/5aaf8666-5b31-4daf-88c5-1b767f32926e" />
 
 
 

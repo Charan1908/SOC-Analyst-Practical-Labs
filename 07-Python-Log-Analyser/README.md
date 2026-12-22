@@ -84,6 +84,7 @@ View the generated JSON report:
 cat output/log_report.json
 ```
 
+
 ## Evidence Screenshots
 
 ### Screenshot 1 – Sample Authentication Logs

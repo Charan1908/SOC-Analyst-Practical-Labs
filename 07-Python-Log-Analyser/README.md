@@ -106,7 +106,7 @@ cat output/log_report.json
 ## Skills Demonstrated
 - Linux log analysis
 - Authentication event monitoring
-- Suspicious IP identification
+- Suspicious IP identification 
 - Basic brute-force detection logic
 - Python scripting for security automation
 - JSON report generation

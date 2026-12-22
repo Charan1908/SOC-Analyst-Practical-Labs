@@ -24,18 +24,18 @@ A Python-based cybersecurity tool designed to analyse suspicious email messages 
 
 ```text
 06-Phishing-Email-Analyser/
+├── Screenshot_1.png
+├── Screenshot_2.png
+├── Screenshot_3.png
+├── Screenshot_4.png
+├── README.md
 ├── samples/
 │   └── suspicious_email.eml
 ├── scripts/
 │   └── phishing_analyser.py
 ├── output/
 │   └── analysis.json
-├── reports/
-│   ├── 01-suspicious-email.png
-│   ├── 02-phishing-analyser-code.png
-│   ├── 03-detection-results.png
-│   └── 04-analysis-report.png
-└── README.md
+└── reports/
 ```
 
 ## Detection Capabilities
